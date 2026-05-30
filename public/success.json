@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "image_url": "https://i.ibb.co.com/DPnQ5xg1/lawyer.jpg",
+    "count": 199,
+    "title": "Total Lawyer"
+  },
+  {
+    "id": 2,
+    "image_url": "https://i.ibb.co.com/Df9X4jGG/reviews.jpg",
+    "count": 467,
+    "title": "Total Reviews"
+  },
+  {
+    "id": 3,
+    "image_url": "https://i.ibb.co.com/848x4grL/case.jpg",
+    "count": 1900,
+    "title": "Cases Initiated"
+  },
+  {
+    "id": 4,
+    "image_url": "https://i.ibb.co.com/5hGyQKpR/stuffs.jpg",
+    "count": 300,
+    "title": "Total Stuffs"
+  }
+]
